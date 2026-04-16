@@ -1,0 +1,11 @@
+id,order_id,payment_method,amount,status
+1,1,credit_card,25.50,success
+2,2,paypal,18.00,success
+3,3,credit_card,42.00,success
+4,4,bank_transfer,15.75,success
+5,5,credit_card,30.00,pending
+6,6,paypal,22.50,success
+7,7,credit_card,12.00,refunded
+8,8,credit_card,55.00,success
+9,9,bank_transfer,8.50,success
+10,10,paypal,19.00,success
